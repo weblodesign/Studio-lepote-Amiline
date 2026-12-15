@@ -3,20 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ami Line | Frizersko-kozmetički salon Novi Pazar</title>
-  <meta name="description" content="Frizersko-kozmetički salon Ami Line u Novom Pazaru. Sa vama od 2010. godine – vrhunske frizerske usluge, balayage, tretmani lica, manikir i profesionalno šminkanje.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>Frizersko-kozmetički salon Ami Line u Novom Pazaru | Balayage i nega</title>
+  <meta name="description" content="Ami Line je frizersko-kozmetički salon u Novom Pazaru, sa vama od 2010. godine. Balayage, šišanje, farbanje, tretmani lica, nokti i šminkanje.">
   
   <!-- Open Graph / Društvene mreže -->
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="sr_RS">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Frizersko-kozmetički salon Ami Line u Novom Pazaru">
+  <meta name="twitter:description" content="Ami Line — frizerske i kozmetičke usluge u Novom Pazaru od 2010. godine.">
+  <meta name="twitter:image" content="og-image.jpg">
   <meta property="og:title" content="Ami Line | Frizersko-kozmetički salon Novi Pazar">
   <meta property="og:description" content="Vaša oaza lepote i nege u Novom Pazaru još od 2010. godine. Zakažite svoj termin.">
   <!-- SLIKA: og-image.jpg – reprezentativna fotografija salona ili logotipa za deljenje na mrežama, 1200x630 -->
   <meta property="og:image" content="og-image.jpg">
 
-  <!-- Google Fonts -->
+  <!-- Preconnect i optimizovano učitavanje Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="hero.jpg" fetchpriority="high">
 
   <style>
     :root {
@@ -928,6 +937,41 @@
       }
     }
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Ami Line",
+    "description": "Frizersko-kozmetički salon u Novom Pazaru. Sa klijentima od 2010. godine.",
+    "telephone": "+381649505030",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Salih bega Rasovca br. 2",
+      "postalCode": "36300",
+      "addressLocality": "Novi Pazar",
+      "addressCountry": "RS"
+    },
+    "sameAs": [
+      "https://instagram.com/studio_lepote_amiline"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    ]
+  }
+  </script>
+
 </head>
 <body>
 
@@ -964,7 +1008,7 @@
     <!-- 2. HERO SEKCIJA -->
     <section id="pocetna" class="hero">
       <!-- SLIKA: hero.jpg – enterijer salona ili luksuzna frizura u toplim tonovima, 1920x1080 -->
-      <img src="hero.jpg" alt="Frizersko-kozmetički salon Ami Line u Novom Pazaru" class="hero-bg">
+      <img src="hero.jpg" alt="Frizersko-kozmetički salon Ami Line u Novom Pazaru" class="hero-bg" fetchpriority="high" decoding="async">
       <div class="hero-overlay"></div>
 
       <div class="container hero-content">
@@ -976,7 +1020,7 @@
           Novi Pazar • Tradicija od 2010. godine
         </div>
 
-        <h1 class="hero-title">Ami Line — <em>Vaša lepota, naša posvećenost</em></h1>
+        <h1 class="hero-title">Frizersko-kozmetički salon Ami Line u Novom Pazaru — <em>Vaša lepota, naša posvećenost</em></h1>
 
         <p class="hero-subtitle">
           Dobrodošli u frizersko-kozmetički salon u Novom Pazaru gde se iskustvo od 2010. godine spaja sa savremenim tehnikama nege kose, lica i tela.
@@ -999,7 +1043,7 @@
       <div class="container about-grid">
         <div class="about-image-wrap">
           <!-- SLIKA: o-nama.jpg – enterijer salona Ami Line ili tim frizera i kozmetičara na poslu, 800x1000 -->
-          <img src="slike/slika11.png" alt="Enterijer i tim frizersko-kozmetičkog salona Ami Line">
+          <img src="slike/slika11.png" alt="Enterijer i tim frizersko-kozmetičkog salona Ami Line" loading="lazy" decoding="async">
           <div class="about-experience-badge">
             <strong>Od 2010.</strong>
             <span>sa vama u Novom Pazaru</span>
@@ -1197,49 +1241,49 @@
         <div class="gallery-grid">
           <figure class="gallery-item">
             <!-- SLIKA: galerija-1.jpg – balayage i talasi na dugoj kosi, 800x800 -->
-            <img src="slike/slika9.webp" alt="Balayage tehnika farbanja u salonu Ami Line">
+            <img src="slike/slika9.webp" alt="Balayage tehnika farbanja u salonu Ami Line" loading="lazy" decoding="async">
             <figcaption class="gallery-caption">Balayage &amp; meki talasi</figcaption>
           </figure>
 
           <figure class="gallery-item">
             <!-- SLIKA: galerija-2.jpg – svečana frizura i stilizovanje, 800x800 -->
-            <img src="slike/slika2.webp" alt="Svečana frizura za posebne prilike">
+            <img src="slike/slika2.webp" alt="Svečana frizura za posebne prilike" loading="lazy" decoding="async">
             <figcaption class="gallery-caption">Svečane frizure</figcaption>
           </figure>
 
           <figure class="gallery-item">
             <!-- SLIKA: galerija-3.jpg – kozmetički tretman lica i nega kože, 800x800 -->
-            <img src="slike/slika3.webp" alt="Kozmetički tretman lica u salonu Ami Line">
+            <img src="slike/slika3.webp" alt="Kozmetički tretman lica u salonu Ami Line" loading="lazy" decoding="async">
             <figcaption class="gallery-caption">Tretmani nege lica</figcaption>
           </figure>
 
           <figure class="gallery-item">
             <!-- SLIKA: galerija-4.jpg – profesionalno farbanje i sjaj zdrave kose, 800x800 -->
-            <img src="slike/slika4.webp" alt="Farbanje i dubinska nega kose">
+            <img src="slike/slika4.webp" alt="Farbanje i dubinska nega kose" loading="lazy" decoding="async">
             <figcaption class="gallery-caption">Farbanje i nega kose</figcaption>
           </figure>
 
           <figure class="gallery-item">
             <!-- SLIKA: galerija-5.jpg – nadogradnja i izlivanje noktiju u nude tonovima, 800x800 -->
-            <img src="slike/slika10.webp" alt="Estetsko izlivanje i nadogradnja noktiju">
+            <img src="slike/slika10.webp" alt="Estetsko izlivanje i nadogradnja noktiju" loading="lazy" decoding="async">
             <figcaption class="gallery-caption">Izlivanje i nadogradnja noktiju</figcaption>
           </figure>
 
           <figure class="gallery-item">
             <!-- SLIKA: galerija-6.jpg – profesionalno večernje šminkanje, 800x800 -->
-            <img src="slike/slika6.webp" alt="Profesionalno šminkanje u Novom Pazaru">
+            <img src="slike/slika6.webp" alt="Profesionalno šminkanje u Novom Pazaru" loading="lazy" decoding="async">
             <figcaption class="gallery-caption">Profesionalno šminkanje</figcaption>
           </figure>
 
           <figure class="gallery-item">
             <!-- SLIKA: galerija-7.jpg – moderno šišanje i feniranje, 800x800 -->
-            <img src="slike/slika7.webp" alt="Šišanje i feniranje u salonu Ami Line">
+            <img src="slike/slika7.webp" alt="Šišanje i feniranje u salonu Ami Line" loading="lazy" decoding="async">
             <figcaption class="gallery-caption">Šišanje i feniranje</figcaption>
           </figure>
 
           <figure class="gallery-item">
             <!-- SLIKA: galerija-8.jpg – detalj enterijera salona Ami Line, 800x800 -->
-            <img src="slike/slika8.webp" alt="Prijatan ambijent salona Ami Line">
+            <img src="slike/slika8.webp" alt="Prijatan ambijent salona Ami Line" loading="lazy" decoding="async">
             <figcaption class="gallery-caption">Ambijent našeg salona</figcaption>
           </figure>
         </div>
@@ -1386,7 +1430,8 @@
               <iframe
                 title="Lokacija frizersko-kozmetičkog salona Ami Line, Salih bega Rasovca 2, Novi Pazar"
                 src="https://www.openstreetmap.org/export/embed.html?bbox=20.5050%2C43.1320%2C20.5250%2C43.1440&amp;layer=mapnik"
-                loading="lazy">
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
               </iframe>
             </div>
 
@@ -1486,16 +1531,15 @@
       });
     });
 
-    // Obrada kontakt forme (demo prikaz za probnu verziju)
+    // Forma trenutno nema povezanu serversku/email obradu.
+    // Ne prikazujemo lažnu potvrdu da je upit poslat.
     const appointmentForm = document.getElementById('appointmentForm');
     const formFeedback = document.getElementById('formFeedback');
 
     appointmentForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = document.getElementById('clientName').value.trim();
       formFeedback.style.display = 'block';
-      formFeedback.textContent = `Hvala, ${name}! Vaš upit je zabeležen. Za najbržu potvrdu termina možete nas pozvati direktno na 064 950 5030.`;
-      appointmentForm.reset();
+      formFeedback.textContent = 'Ovaj obrazac trenutno nije povezan sa sistemom za slanje upita. Molimo pozovite salon na 064 950 5030 radi zakazivanja.';
     });
   </script>
 </body>
