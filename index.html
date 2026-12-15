@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ami Line | Frizersko-kozmetički salon Novi Pazar</title>
+  <meta name="description" content="Frizersko-kozmetički salon Ami Line u Novom Pazaru. Sa vama od 2010. godine – vrhunske frizerske usluge, balayage, tretmani lica, manikir i profesionalno šminkanje.">
+  
+  <!-- Open Graph / Društvene mreže -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ami Line | Frizersko-kozmetički salon Novi Pazar">
+  <meta property="og:description" content="Vaša oaza lepote i nege u Novom Pazaru još od 2010. godine. Zakažite svoj termin.">
+  <!-- SLIKA: og-image.jpg – reprezentativna fotografija salona ili logotipa za deljenje na mrežama, 1200x630 -->
+  <meta property="og:image" content="og-image.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-white: #FFFFFF;
+      --bg-cream: #FAF6F2;
+      --bg-nude: #F2E8DF;
+      --gold: #B88E54;
+      --gold-dark: #9A733E;
+      --gold-light: #DFC7A7;
+      --brown-dark: #2C221E;
+      --brown-text: #594A42;
+      --brown-muted: #82736B;
+      --border-subtle: rgba(184, 142, 84, 0.25);
+      --shadow-soft: 0 10px 30px rgba(44, 34, 30, 0.06);
+      --shadow-hover: 0 16px 40px rgba(44, 34, 30, 0.12);
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --transition: all 0.3s ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--brown-text);
+      background-color: var(--bg-white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--brown-dark);
+      line-height: 1.2;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section-padding {
+      padding: 5.5rem 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      color: var(--brown-muted);
+      font-size: 1rem;
+    }
+
+    /* Dugmad */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.95rem 2rem;
+      border-radius: 50px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background-color: var(--gold);
+      color: var(--bg-white);
+      border-color: var(--gold);
+      box-shadow: 0 8px 20px rgba(184, 142, 84, 0.3);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background-color: rgba(255, 255, 255, 0.9);
+      color: var(--brown-dark);
+      border-color: var(--brown-dark);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--brown-dark);
+      color: var(--bg-white);
+      transform: translateY(-2px);
+    }
+
+    /* 1. HEADER / NAVIGACIJA */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: var(--transition);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo-text {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--brown-dark);
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .logo-text span {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 3px;
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 2.25rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 0.92rem;
+      font-weight: 400;
+      color: var(--brown-dark);
+      position: relative;
+      padding: 0.25rem 0;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--gold);
+      transition: var(--transition);
+    }
+
+    .nav-link:hover {
+      color: var(--gold);
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+      color: var(--brown-dark);
+    }
+
+    /* 2. HERO SEKCIJA */
+    .hero {
+      position: relative;
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      background-color: var(--bg-cream);
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+      background-color: var(--bg-nude);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(250, 246, 242, 0.95) 0%,
+        rgba(250, 246, 242, 0.85) 55%,
+        rgba(250, 246, 242, 0.45) 100%
+      );
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+      padding: 4rem 0;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-subtle);
+      padding: 0.45rem 1.1rem;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--brown-dark);
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-badge svg {
+      color: var(--gold);
+    }
+
+    .hero-title {
+      font-size: clamp(2.7rem, 5.5vw, 4.3rem);
+      font-weight: 700;
+      color: var(--brown-dark);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.02rem, 1.8vw, 1.15rem);
+      color: var(--brown-text);
+      margin-bottom: 2.25rem;
+      max-width: 580px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* 3. O NAMA */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-image-wrap {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      background-color: var(--bg-nude);
+      aspect-ratio: 4 / 5;
+    }
+
+    .about-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-experience-badge {
+      position: absolute;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background-color: var(--bg-white);
+      padding: 1.25rem 1.5rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+      border-left: 4px solid var(--gold);
+      text-align: center;
+    }
+
+    .about-experience-badge strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .about-experience-badge span {
+      font-size: 0.78rem;
+      color: var(--brown-dark);
+      font-weight: 500;
+    }
+
+    .about-text p {
+      margin-bottom: 1.25rem;
+      font-size: 1.02rem;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: 2.25rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .value-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .value-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--bg-cream);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .value-item h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+
+    .value-item p {
+      font-size: 0.85rem;
+      color: var(--brown-muted);
+      margin-bottom: 0;
+    }
+
+    /* 4. USLUGE */
+    .services-section {
+      background-color: var(--bg-cream);
+    }
+
+    .service-category {
+      margin-bottom: 4rem;
+    }
+
+    .service-category:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .category-header h3 {
+      font-size: 1.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .category-line {
+      height: 1px;
+      width: 100%;
+      background-color: var(--border-subtle);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background-color: var(--bg-white);
+      padding: 2rem 1.75rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--gold);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background-color: var(--bg-nude);
+      color: var(--gold-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .service-card h4 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--brown-muted);
+    }
+
+    .pricelist-notice {
+      margin-top: 3.5rem;
+      background-color: var(--bg-white);
+      border: 1px dashed var(--gold);
+      border-radius: var(--radius-md);
+      padding: 1.75rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .pricelist-notice h4 {
+      font-size: 1.4rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .pricelist-notice p {
+      font-size: 0.92rem;
+      color: var(--brown-muted);
+    }
+
+    /* 5. GALERIJA */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      background-color: var(--bg-nude);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.07);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 1rem;
+      background: linear-gradient(to top, rgba(44, 34, 30, 0.8), transparent);
+      color: var(--bg-white);
+      font-size: 0.85rem;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .gallery-item:hover .gallery-caption {
+      opacity: 1;
+    }
+
+    /* 6. RECENZIJE */
+    .reviews-section {
+      background-color: var(--bg-nude);
+    }
+
+    .rating-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      background-color: var(--bg-white);
+      padding: 0.5rem 1.25rem;
+      border-radius: 50px;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--brown-dark);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 2px;
+      font-size: 1.05rem;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .review-card {
+      background-color: var(--bg-white);
+      padding: 2.25rem 2rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .quote-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem;
+      line-height: 1;
+      color: var(--gold-light);
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+    }
+
+    .review-text {
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--brown-dark);
+      margin: 1rem 0 1.5rem;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--brown-muted);
+    }
+
+    /* 7. KONTAKT / LOKACIJA */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .contact-card {
+      background-color: var(--bg-cream);
+      padding: 2.5rem;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .contact-info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .contact-info-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--bg-white);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .contact-info-item strong {
+      display: block;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--brown-muted);
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-info-item a:hover {
+      color: var(--gold);
+    }
+
+    .hours-title {
+      font-size: 1.45rem;
+      margin-bottom: 1rem;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 2rem;
+      font-size: 0.92rem;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hours-table td {
+      padding: 0.55rem 0;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 500;
+      color: var(--brown-dark);
+    }
+
+    .contact-notes {
+      font-size: 0.85rem;
+      color: var(--brown-muted);
+      background-color: var(--bg-white);
+      padding: 0.9rem 1.1rem;
+      border-radius: var(--radius-md);
+      margin-bottom: 1.75rem;
+      border-left: 3px solid var(--gold);
+    }
+
+    .map-and-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    .map-placeholder {
+      width: 100%;
+      height: 260px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-nude);
+    }
+
+    .map-placeholder iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .quick-form {
+      background-color: var(--bg-white);
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .quick-form h3 {
+      font-size: 1.55rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .quick-form p {
+      font-size: 0.88rem;
+      color: var(--brown-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 500;
+      margin-bottom: 0.35rem;
+      color: var(--brown-dark);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.9rem;
+      color: var(--brown-dark);
+      background-color: var(--bg-cream);
+    }
+
+    .form-feedback {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.85rem;
+      border-radius: 8px;
+      background-color: var(--bg-nude);
+      color: var(--brown-dark);
+      font-size: 0.88rem;
+    }
+
+    /* 8. FOOTER */
+    .site-footer {
+      background-color: var(--brown-dark);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 4rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: var(--bg-white);
+      display: inline-block;
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-desc {
+      font-size: 0.9rem;
+      max-width: 360px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .footer-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      color: var(--bg-white);
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .instagram-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 50px;
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--bg-white);
+      font-size: 0.9rem;
+      border: 1px solid rgba(223, 199, 167, 0.3);
+    }
+
+    .instagram-pill:hover {
+      background-color: var(--gold);
+      color: var(--bg-white);
+    }
+
+    .footer-bottom {
+      padding-top: 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 992px) {
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .nav-list {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-white);
+        flex-direction: column;
+        padding: 2rem 1.5rem;
+        gap: 1.25rem;
+        border-bottom: 1px solid var(--border-subtle);
+        box-shadow: var(--shadow-soft);
+        transform: translateY(-150%);
+        opacity: 0;
+        pointer-events: none;
+        transition: var(--transition);
+      }
+
+      .nav-list.active {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-padding {
+        padding: 4rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. HEADER / NAVIGACIJA -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#pocetna" class="logo-text" aria-label="Ami Line početna strana">
+        Ami Line
+        <span>Studio Lepote</span>
+      </a>
+
+      <nav aria-label="Glavna navigacija">
+        <button class="hamburger" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Otvori meni">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <ul class="nav-list" id="primaryNav">
+          <li><a href="#pocetna" class="nav-link">Početna</a></li>
+          <li><a href="#o-nama" class="nav-link">O nama</a></li>
+          <li><a href="#usluge" class="nav-link">Usluge</a></li>
+          <li><a href="#galerija" class="nav-link">Galerija</a></li>
+          <li><a href="#recenzije" class="nav-link">Recenzije</a></li>
+          <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SEKCIJA -->
+    <section id="pocetna" class="hero">
+      <!-- SLIKA: hero.jpg – enterijer salona ili luksuzna frizura u toplim tonovima, 1920x1080 -->
+      <img src="hero.jpg" alt="Frizersko-kozmetički salon Ami Line u Novom Pazaru" class="hero-bg">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          Novi Pazar • Tradicija od 2010. godine
+        </div>
+
+        <h1 class="hero-title">Ami Line — <em>Vaša lepota, naša posvećenost</em></h1>
+
+        <p class="hero-subtitle">
+          Dobrodošli u frizersko-kozmetički salon u Novom Pazaru gde se iskustvo od 2010. godine spaja sa savremenim tehnikama nege kose, lica i tela.
+        </p>
+
+        <div class="hero-actions">
+          <a href="tel:+381649505030" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            Zakaži termin
+          </a>
+          <a href="#usluge" class="btn btn-outline">Pogledaj usluge</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SEKCIJA "O NAMA" -->
+    <section id="o-nama" class="section-padding">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <!-- SLIKA: o-nama.jpg – enterijer salona Ami Line ili tim frizera i kozmetičara na poslu, 800x1000 -->
+          <img src="slike/slika11.png" alt="Enterijer i tim frizersko-kozmetičkog salona Ami Line">
+          <div class="about-experience-badge">
+            <strong>Od 2010.</strong>
+            <span>sa vama u Novom Pazaru</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-eyebrow">O nama</span>
+          <h2 class="section-title">Mesto gde se frizerska umetnost i kozmetička nega susreću</h2>
+          <p>
+            Frizersko-kozmetički salon <strong>Ami Line</strong> uspešno radi od 2010. godine u Novom Pazaru, pružajući ženama kompletne frizerske i kozmetičke usluge pod jednim krovom.
+          </p>
+          <p>
+            Kroz više od decenije rada, naš tim je izgradio prepoznatljiv stil zasnovan na potpunoj posvećenosti svakoj klijentkinji, pažljivom osluškivanju vaših želja i očuvanju zdravlja vaše kose i kože.
+          </p>
+
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
+              </div>
+              <h3>Iskustvo od 2010.</h3>
+              <p>Dugogodišnje poverenje generacija klijentkinja.</p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                </svg>
+              </div>
+              <h3>Vrhunski kvalitet</h3>
+              <p>Provereni preparati i savremene tehnike rada.</p>
+            </div>
+
+            <div class="value-item">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </div>
+              <h3>Posvećenost</h3>
+              <p>Individualan pristup i topla, opuštajuća atmosfera.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SEKCIJA "USLUGE" -->
+    <section id="usluge" class="section-padding services-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Naše usluge</span>
+          <h2 class="section-title">Kompletna frizerska i kozmetička nega</h2>
+          <p class="section-subtitle">
+            Bilo da želite osveženje boje kose, svečanu frizuru ili opuštajući tretman lica i noktiju, u salonu Ami Line čeka vas celovita nega.
+          </p>
+        </div>
+
+        <!-- Kategorija 1: Frizerske usluge -->
+        <div class="service-category">
+          <div class="category-header">
+            <h3>Frizerske usluge</h3>
+            <div class="category-line"></div>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                  <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                  <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <h4>Šišanje i oblikovanje</h4>
+              <p>Precizno šišanje prilagođeno obliku lica i teksturi kose, uz feniranje i stilizovanje za svaki dan ili posebne prilike.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+              </div>
+              <h4>Balayage i pramenovi</h4>
+              <p>Prirodni prelazi, sun-kissed nijanse i moderne tehnike senčenja koje kosi daju dubinu i blistav sjaj.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M18.37 2.63L14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3Z"></path>
+                  <path d="M9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-7"></path>
+                </svg>
+              </div>
+              <h4>Farbanje i nijansiranje</h4>
+              <p>Profesionalno bojenje kose uz maksimalnu zaštitu dlake, toniranje i postizanje željene nijanse bez oštećenja.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"></path>
+                </svg>
+              </div>
+              <h4>Dubinska nega i oporavak kose</h4>
+              <p>Rekonstruktivni tretmani za suvu, oštećenu ili hemijski tretiranu kosu koji vraćaju elastičnost i mekoću.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Kategorija 2: Kozmetičke usluge -->
+        <div class="service-category">
+          <div class="category-header">
+            <h3>Kozmetičke usluge</h3>
+            <div class="category-line"></div>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h4>Tretmani lica</h4>
+              <p>Dubinsko čišćenje, hidratacija i osvežavanje kože lica prilagođeno vašem tipu kože za zdrav i blistav ten.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+                </svg>
+              </div>
+              <h4>Nadogradnja i izlivanje noktiju</h4>
+              <p>Estetsko oblikovanje, nadogradnja i izlivanje noktiju sa dugotrajnim sjajem i urednim završetkom.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                  <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                  <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                </svg>
+              </div>
+              <h4>Profesionalno šminkanje</h4>
+              <p>Dnevna i večernja šminka koja ističe vašu prirodnu lepotu i traje tokom cele proslave ili događaja.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path>
+                  <line x1="16" y1="8" x2="2" y2="22"></line>
+                </svg>
+              </div>
+              <h4>Depilacija i epilacija</h4>
+              <p>Nežni i efikasni tretmani uklanjanja dlačica za glatku i negovanu kožu bez iritacija.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Cenovnik napomena -->
+        <div class="pricelist-notice">
+          <div>
+            <h4>Cenovnik usluga</h4>
+            <p>[PODATAK NEDOSTAJE – dodati tačan cenovnik iz Instagram Highlights-a "Cene" / "Cenovnik" ili konsultovati salon za procenu po dužini kose.]</p>
+          </div>
+          <a href="tel:+381649505030" class="btn btn-primary">Pozovi za informacije</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SEKCIJA "GALERIJA" -->
+    <section id="galerija" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Galerija radova</span>
+          <h2 class="section-title">Trenuci transformacije iz našeg salona</h2>
+          <p class="section-subtitle">
+            Pogledajte deo naših frizerskih i kozmetičkih radova. Više fotografija i video objava potražite na našem Instagram profilu <strong>@studio_lepote_amiline</strong>.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <!-- SLIKA: galerija-1.jpg – balayage i talasi na dugoj kosi, 800x800 -->
+            <img src="slike/slika9.webp" alt="Balayage tehnika farbanja u salonu Ami Line">
+            <figcaption class="gallery-caption">Balayage &amp; meki talasi</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <!-- SLIKA: galerija-2.jpg – svečana frizura i stilizovanje, 800x800 -->
+            <img src="slike/slika2.webp" alt="Svečana frizura za posebne prilike">
+            <figcaption class="gallery-caption">Svečane frizure</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <!-- SLIKA: galerija-3.jpg – kozmetički tretman lica i nega kože, 800x800 -->
+            <img src="slike/slika3.webp" alt="Kozmetički tretman lica u salonu Ami Line">
+            <figcaption class="gallery-caption">Tretmani nege lica</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <!-- SLIKA: galerija-4.jpg – profesionalno farbanje i sjaj zdrave kose, 800x800 -->
+            <img src="slike/slika4.webp" alt="Farbanje i dubinska nega kose">
+            <figcaption class="gallery-caption">Farbanje i nega kose</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <!-- SLIKA: galerija-5.jpg – nadogradnja i izlivanje noktiju u nude tonovima, 800x800 -->
+            <img src="slike/slika10.webp" alt="Estetsko izlivanje i nadogradnja noktiju">
+            <figcaption class="gallery-caption">Izlivanje i nadogradnja noktiju</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <!-- SLIKA: galerija-6.jpg – profesionalno večernje šminkanje, 800x800 -->
+            <img src="slike/slika6.webp" alt="Profesionalno šminkanje u Novom Pazaru">
+            <figcaption class="gallery-caption">Profesionalno šminkanje</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <!-- SLIKA: galerija-7.jpg – moderno šišanje i feniranje, 800x800 -->
+            <img src="slike/slika7.webp" alt="Šišanje i feniranje u salonu Ami Line">
+            <figcaption class="gallery-caption">Šišanje i feniranje</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <!-- SLIKA: galerija-8.jpg – detalj enterijera salona Ami Line, 800x800 -->
+            <img src="slike/slika8.webp" alt="Prijatan ambijent salona Ami Line">
+            <figcaption class="gallery-caption">Ambijent našeg salona</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SEKCIJA "RECENZIJE" -->
+    <section id="recenzije" class="section-padding reviews-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Utisci klijentkinja</span>
+          <h2 class="section-title">Šta kažu dame koje nam veruju</h2>
+          <div class="rating-summary">
+            <span class="stars" aria-label="Ocena 4.8 od 5 zvezdica">★★★★★</span>
+            <span>4.8 / 5 na osnovu 46 Google recenzija</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p class="review-text">“Devojke su preljubazne i divne”</p>
+            <div class="review-author">
+              <span>Klijentkinja • Google recenzija</span>
+              <span class="stars" aria-label="5 zvezdica">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p class="review-text">“Profesionalnost pre svega”</p>
+            <div class="review-author">
+              <span>Klijentkinja • Google recenzija</span>
+              <span class="stars" aria-label="5 zvezdica">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p class="review-text">“Spasile su mi kosu”</p>
+            <div class="review-author">
+              <span>Klijentkinja • Google recenzija</span>
+              <span class="stars" aria-label="5 zvezdica">★★★★★</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SEKCIJA "KONTAKT / LOKACIJA" -->
+    <section id="kontakt" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Kontakt i lokacija</span>
+          <h2 class="section-title">Zakažite svoj termin u Novom Pazaru</h2>
+          <p class="section-subtitle">
+            Posetite nas u našem salonu ili nas pozovite kako bismo zajedno pronašli termin koji vam najviše odgovara.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Leva kolona: Informacije + Radno vreme -->
+          <div class="contact-card">
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <div class="contact-info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Adresa</strong>
+                  <span>Salih bega Rasovca br. 2, 36300 Novi Pazar</span>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <div class="contact-info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Telefon za zakazivanje</strong>
+                  <a href="tel:+381649505030">064 950 5030</a>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <div class="contact-info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Instagram</strong>
+                  <a href="https://instagram.com/studio_lepote_amiline" target="_blank" rel="noopener noreferrer">@studio_lepote_amiline</a>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <div class="contact-info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <span>[PODATAK NEDOSTAJE – dodati email salona]</span>
+                </div>
+              </li>
+            </ul>
+
+            <h3 class="hours-title">Radno vreme</h3>
+            <table class="hours-table" aria-label="Radno vreme salona Ami Line">
+              <tbody>
+                <tr><td>Ponedeljak</td><td>10:00 – 19:00</td></tr>
+                <tr><td>Utorak</td><td>10:00 – 19:00</td></tr>
+                <tr><td>Sreda</td><td>10:00 – 19:00</td></tr>
+                <tr><td>Četvrtak</td><td>10:00 – 19:00</td></tr>
+                <tr><td>Petak</td><td>10:00 – 19:00</td></tr>
+                <tr><td>Subota</td><td>10:00 – 18:00</td></tr>
+                <tr><td>Nedelja</td><td>10:00 – 18:00</td></tr>
+              </tbody>
+            </table>
+
+            <div class="contact-notes">
+              Napomena: Obavezno zakazivanje unapred • Besplatan Wi-Fi • Plaćanje u gotovini.
+            </div>
+
+            <a href="tel:+381649505030" class="btn btn-primary" style="width: 100%;">
+              Zakaži termin telefonom
+            </a>
+          </div>
+
+          <!-- Desna kolona: Mapa + Upit forma -->
+          <div class="map-and-form">
+            <div class="map-placeholder">
+              <!-- GOOGLE MAPS EMBED PLACEHOLDER: zameniti tačnim embed kodom za Salih bega Rasovca 2, Novi Pazar -->
+              <iframe
+                title="Lokacija frizersko-kozmetičkog salona Ami Line, Salih bega Rasovca 2, Novi Pazar"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=20.5050%2C43.1320%2C20.5250%2C43.1440&amp;layer=mapnik"
+                loading="lazy">
+              </iframe>
+            </div>
+
+            <form class="quick-form" id="appointmentForm">
+              <h3>Pošaljite upit za termin</h3>
+              <p>Ostavite podatke i željenu uslugu, a mi ćemo vas kontaktirati radi potvrde termina.</p>
+
+              <div class="form-group">
+                <label for="clientName">Ime i prezime *</label>
+                <input type="text" id="clientName" name="clientName" required placeholder="Vaše ime">
+              </div>
+
+              <div class="form-group">
+                <label for="clientPhone">Broj telefona *</label>
+                <input type="tel" id="clientPhone" name="clientPhone" required placeholder="06X XXX XXXX">
+              </div>
+
+              <div class="form-group">
+                <label for="serviceType">Željena usluga</label>
+                <select id="serviceType" name="serviceType">
+                  <option value="frizerske">Frizerske usluge (šišanje, balayage, farbanje...)</option>
+                  <option value="kozmeticke">Kozmetičke usluge (tretman lica, nokti, šminka...)</option>
+                  <option value="kombinovano">Kombinovani tretman</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-outline" style="width: 100%;">Pošalji upit</button>
+              <div class="form-feedback" id="formFeedback" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#pocetna" class="footer-logo">Ami Line</a>
+          <p class="footer-desc">
+            Frizersko-kozmetički salon u Novom Pazaru. Sa vama od 2010. godine — posvećeni vašoj kosi, licu i lepoti.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Brzi linkovi</h3>
+          <ul class="footer-links">
+            <li><a href="#pocetna">Početna</a></li>
+            <li><a href="#o-nama">O nama</a></li>
+            <li><a href="#usluge">Frizerske i kozmetičke usluge</a></li>
+            <li><a href="#galerija">Galerija</a></li>
+            <li><a href="#recenzije">Recenzije</a></li>
+            <li><a href="#kontakt">Kontakt i lokacija</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Pratite nas</h3>
+          <p style="font-size: 0.88rem; margin-bottom: 1rem; color: rgba(255,255,255,0.72);">
+            Najnovije radove, transformacije i slobodne termine pratite na našem Instagram profilu:
+          </p>
+          <a href="https://instagram.com/studio_lepote_amiline" target="_blank" rel="noopener noreferrer" class="instagram-pill">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            @studio_lepote_amiline
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ami Line — Frizersko-kozmetički salon, Novi Pazar. Sva prava zadržana.</span>
+        <span>Salih bega Rasovca br. 2, Novi Pazar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobilni hamburger meni
+    const menuToggle = document.getElementById('menuToggle');
+    const primaryNav = document.getElementById('primaryNav');
+    const navLinks = primaryNav.querySelectorAll('a');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = primaryNav.classList.toggle('active');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        primaryNav.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Obrada kontakt forme (demo prikaz za probnu verziju)
+    const appointmentForm = document.getElementById('appointmentForm');
+    const formFeedback = document.getElementById('formFeedback');
+
+    appointmentForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      formFeedback.style.display = 'block';
+      formFeedback.textContent = `Hvala, ${name}! Vaš upit je zabeležen. Za najbržu potvrdu termina možete nas pozvati direktno na 064 950 5030.`;
+      appointmentForm.reset();
+    });
+  </script>
+</body>
+</html>
